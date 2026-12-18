@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Training outputs and datasets (keep outside Git)
+datasets/
+data/
+checkpoints/
+weights/
+models/*.pt
+models/*.pth
+models/*.onnx
+*.safetensors
+*.ckpt
+
+# Runtime / experiment artifacts
+runs/
+outputs/
+logs/
+*.log
+.DS_Store
